@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>John Inoc - Profile Card</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="profile-card">
+
+        <div class="blue-header"></div>
+
+        <div class="profile-picture">
+            <img src="profile.jpg" alt="John Inoc">
+        </div>
+
+        <div class="profile-info">
+            <h2>John Inoc</h2>
+            <p>IT Student & Web Developer</p>
+        </div>
+
+        <div class="social-icons">
+            <a href="#" class="facebook">f</a>
+            <a href="#" class="twitter">♥</a>
+            <a href="#" class="instagram">◎</a>
+            <a href="#" class="youtube">▶</a>
+        </div>
+
+        <div class="buttons">
+            <button>Subscribe</button>
+            <button>Message</button>
+        </div>
+
+        <div class="statistics">
+            <div>♡ 60.4k</div>
+            <div>▢ 20k</div>
+            <div>↪ 12.4k</div>
+        </div>
+
+    </div>
+
+</body>
+</html>
